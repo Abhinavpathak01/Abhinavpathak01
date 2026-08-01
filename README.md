@@ -83,19 +83,3 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Abhinavpathak01&show_icons=true&theme=default&hide_title=false" alt="Abhinav's GitHub stats" height="165"/>
-  <img src="https://streak-stats.demolab.com/?user=Abhinavpathak01" alt="Abhinav's GitHub streak" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhinavpathak01&layout=compact" alt="Top Languages" height="165"/>
-</p>
-
----
-
-<p align="center">
-  📫 Reach me at <b>pathakabhinav72@gmail.com</b> · Open to Software Development & ML/AI opportunities
-</p>
