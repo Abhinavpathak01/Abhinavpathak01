@@ -39,7 +39,7 @@
 | [🌡️ HeatShield – Early Heatwave Prediction System](https://github.com/Abhinavpathak01/HeatShield_ml_tensorboard) | Supervised ML model predicting heatwave risk from climate data, 88%+ accuracy via ROC-AUC evaluation | Python, ML |
 | [🧠 MindWell – Mental Health Support App](https://github.com/Abhinavpathak01/MindWell_Hackathon) | Full-stack platform for journaling and mood tracking, built in 48 hours for Smart India Hackathon | React, Node.js, MongoDB |
 | [📚 InterviewPrep](https://github.com/Abhinavpathak01/InterviewPrep_java) | Full-stack platform for practicing coding interview questions with test case validation and performance tracking | Java |
-| [🗺️ Smart Travel Planner](https://github.com/Abhinavpathak01/Smart-travel-planners-) | Web app for planning trips | HTML |
+| [🗺️ FirstFlight-Travels](https://github.com/Abhinavpathak01/FirstFlight-Travels) | Web app for planning trips | HTML |
 
 ---
 
