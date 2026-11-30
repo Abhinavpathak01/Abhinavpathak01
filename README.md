@@ -34,6 +34,7 @@
 
 | Project | Description | Tech |
 |---|---|---|
+| [🛡️ WiSecure 2.0 – AI-Powered Network Security Monitor](https://github.com/Abhinavpathak01/WiSecure-2.0) | Live traffic monitoring with ML anomaly detection, hybrid risk scoring, alert correlation and a Flask SOC dashboard | Python, Flask, Scapy, ML |
 | [🤟 Sign Language Detection & Speech Conversion](https://github.com/Abhinavpathak01/Sign-Language-Detection-Speech-Conversion-System) | Real-time gesture recognition system detecting 20+ sign language gestures (~85% accuracy) with speech synthesis for accessibility | Python, OpenCV |
 | [📶 WiSecure – Smart WiFi & Network Safety Monitor](https://github.com/Abhinavpathak01/WiSecure_networksecurity_ml) | NLP-based chatbot for automated network threat detection; intent recognition pipeline cut manual response time by 40% | Python, NLP, ML |
 | [🌡️ HeatShield – Early Heatwave Prediction System](https://github.com/Abhinavpathak01/HeatShield_ml_tensorboard) | Supervised ML model predicting heatwave risk from climate data, 88%+ accuracy via ROC-AUC evaluation | Python, ML |
